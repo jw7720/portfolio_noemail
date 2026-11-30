@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>정지우 | Isaac Sim 디지털 트윈 · AMR·6축 로봇 시뮬레이션 엔지니어</title>
-<meta name="description" content="NVIDIA Isaac Sim 디지털 트윈·시뮬레이션 환경 구축과 AMR 자율주행, 6축 매니퓰레이터 시뮬레이션·Sim-to-Real 역량을 갖춘 로보틱스 엔지니어 정지우의 포트폴리오." />
+<title>정지우 | 로봇 시뮬레이션 · 제어 검증</title>
+<meta name="description" content="로보틱스 엔지니어 정지우의 포트폴리오. 액추에이터 가상화, 스카라 로봇 제어 검증, 협동로봇 실링 자동화와 AMR 자율주행 프로젝트를 소개합니다." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -176,14 +176,14 @@
 
 <header class="hero">
   <div class="wrap">
-    <h1>Isaac Sim 디지털 트윈 ·<br /><span class="role">AMR·6축 로봇 시뮬레이션 엔지니어</span></h1>
+    <h1>로봇 시뮬레이션 · <span class="role">제어 검증</span></h1>
     <p class="tagline">
-      실물 로봇 도입 전, NVIDIA Isaac Sim으로 디지털 트윈·시뮬레이션 환경을 구축해 주행·제어 로직을 검증하고,
-      메카넘 AMR 실물 자율주행은 물론 6축 매니퓰레이터(Dobot Nova2) 시뮬레이션과 Sim-to-Real까지 연결해 온 엔지니어입니다.
+      로봇의 동작을 가상 환경에서 시험하고 실물 장비에서 검증하는 엔지니어 정지우입니다.
+      현재 한국전자기술연구원에서 액추에이터와 스카라(SCARA) 로봇을 가상화하고 실물과의 정합성을 검증합니다.
     </p>
     <div class="hero-meta">
       <span class="chip">Isaac Sim 디지털 트윈</span>
-      <span class="chip">시뮬레이션 환경 구축</span>
+      <span class="chip">실물 정합성 검증</span>
       <span class="chip">AMR 자율주행</span>
       <span class="chip">6축 매니퓰레이터 시뮬레이션</span>
       <span class="chip">Sim-to-Real</span>
@@ -200,20 +200,13 @@
   <div class="wrap">
     <div class="section-title">About Me</div>
     <p>
-      <b style="color:var(--text)">NVIDIA Isaac Sim / Isaac Lab 기반으로 로봇 시뮬레이션·강화학습(RL)과 Sim-to-Real을 다뤄 온</b> 로보틱스 엔지니어입니다.
-      설계 파일(SolidWorks)에서 URDF·USD로 변환하고, 센서(카메라·LiDAR)·물리·controller·planner·ROS2를 연동해
-      "실물이 오기 전에 미리 돌려볼 수 있는" 시뮬레이션 환경을 구성합니다.
-      바퀴형 AMR(메카넘·지게차)과 6축 매니퓰레이터(Dobot Nova2)를 Isaac Sim으로 다뤘고,
-      메카넘 AMR 실물 자율주행과 시뮬레이션 동작을 실물로 옮기는 Sim-to-Real, 그리고 현재
-      <b style="color:var(--text)">4축 로봇 카메라 캘리브레이션 &amp; 강화학습(Isaac Lab)</b>을 진행하고 있습니다.
+      SolidWorks 설계 파일을 URDF와 USD로 변환하고, Isaac Sim에서 센서와 구동계를 ROS 2에 연결합니다.
+      이렇게 만든 환경에서 이동 로봇의 주행 경로와 로봇 팔의 동작을 먼저 시험합니다.
     </p>
     <ul>
-      <li><b>Isaac Sim 시뮬레이션 환경 구축</b>에 강점 — 설계→URDF→USD 변환, 센서·물리·제어·ROS2 연동으로 실물 도입 전 검증 환경을 구현.</li>
-      <li><b>AMR(메카넘·지게차)</b>과 <b>6축 매니퓰레이터(Dobot Nova2)</b>를 모두 Isaac Sim으로 구축·검증한 경험.</li>
-      <li>자율주행 스택(SLAM · Nav2 · 경로 계획 · 도킹)을 시뮬레이션과 <b>실물 AMR</b> 양쪽에서 구현·적용.</li>
-      <li><b>Sim-to-Real</b> — 시뮬레이션에서 검증한 동작을 커스텀 ROS2 브리지로 실물 로봇(AMR·매니퓰레이터)에 연동.</li>
-      <li>현재 <b>Isaac Lab 기반 4축 로봇 강화학습(RL)·카메라 캘리브레이션</b>을 진행하며 학습 기반 제어로 역량 확장 중.</li>
-      <li>데이터 분석(EDA·통계·머신러닝) 배경으로 센서 데이터·결과를 정량 분석·검증.</li>
+      <li><b>자율주행</b>에서는 지게차 AMR의 주행·도킹을 가상 창고에서 시험했고, 메카넘 휠 AMR에는 SLAM과 Nav2를 적용해 실물 주행을 검증했습니다.</li>
+      <li><b>6축 매니퓰레이터</b>는 ROS 2 브리지를 직접 개발해 같은 명령으로 가상 로봇과 실물 Dobot Nova2를 구동했습니다.</li>
+      <li><b>로봇 학습과 데이터 분석</b>에서는 Isaac Lab으로 4축 로봇의 동작을 학습·시험했고, 센서 데이터와 실험 결과를 탐색적 데이터 분석(EDA)과 통계 기법으로 검토했습니다.</li>
     </ul>
   </div>
 </section>
@@ -227,7 +220,7 @@
         <div class="skill-row"><span class="lv">◎</span><span class="nm">NVIDIA Isaac Sim</span><span class="note">디지털 트윈·물리/센서·ROS2 브리지</span></div>
         <div class="skill-row"><span class="lv">◎</span><span class="nm">USD (OpenUSD)</span><span class="note">에셋 관리·pxr 스크립팅</span></div>
         <div class="skill-row"><span class="lv">◎</span><span class="nm">URDF ↔ USD 변환</span><span class="note">SolidWorks→URDF→USD</span></div>
-        <div class="skill-row"><span class="lv">○</span><span class="nm">Isaac Lab / Gym</span><span class="note">로봇 RL 테스트 진행 중</span></div>
+        <div class="skill-row"><span class="lv">○</span><span class="nm">Isaac Lab / Gym</span><span class="note">로봇 강화학습 환경 구성·시험</span></div>
       </div>
       <div class="skill-card">
         <h3>Robot Software</h3>
@@ -254,17 +247,24 @@
     <div class="section-title">Work Experience</div>
     <div class="exp-card">
       <div>
+        <div class="co">한국전자기술연구원 <span class="pos">· 연구원</span></div>
+      </div>
+      <div class="date">2026.11 ~ 재직 중</div>
+      <p>액추에이터 3개와 스카라(SCARA) 로봇을 모델별로 Isaac Sim에 가상화했습니다. 각속도 오차, 거리 오차 등 모델별 기준을 정해 가상 모델과 실물의 정합성을 검증했고, 반복 시험한 조건과 결과를 시험보고서로 정리했습니다.</p>
+    </div>
+    <div class="exp-card">
+      <div>
         <div class="co">제이엔이웍스(시스텍) <span class="pos">· R&amp;D S/W 연구원</span></div>
       </div>
-      <div class="date">2026.08 ~ 재직 중</div>
-      <p>라인스캐너 기반 시편 스캔부터 <b style="color:var(--text)">Isaac Sim 실링 경로 생성·cuRobo 충돌 회피 경로 계획</b>, 공압·로봇 연동 및 통합 제어 프로세스 구축 담당.</p>
+      <div class="date">2026.08 ~ 2026.10</div>
+      <p>라인 스캐너로 얻은 시편 형상으로 <b style="color:var(--text)">실링 경로와 충돌 회피 궤적</b>을 생성했습니다. 공압 장치와 협동로봇을 연동해 실제 시편에 실링재를 도포했습니다.</p>
     </div>
     <div class="exp-card">
       <div>
         <div class="co">(주)에이아이코리아 <span class="pos">· R&amp;D S/W 연구원</span></div>
       </div>
       <div class="date">2025.07 ~ 2026.08</div>
-      <p>AMR(메카넘·지게차)·매니퓰레이터의 <b style="color:var(--text)">Isaac Sim 디지털 트윈·시뮬레이션 환경 구축</b>과 실물 AMR 자율주행·Sim-to-Real 개발 담당.</p>
+      <p>메카넘·지게차 AMR과 6축 매니퓰레이터의 <b style="color:var(--text)">Isaac Sim 디지털 트윈</b>을 구축했습니다. 시뮬레이션에서 시험한 자율주행 코드를 실물 메카넘 AMR에 적용하고, 가상 로봇 팔과 실물 로봇 팔을 연동했습니다.</p>
     </div>
   </div>
 </section>
@@ -276,11 +276,11 @@
 
       <div class="proj">
         <div class="proj-head"><span class="proj-num">01</span><h3>협동로봇 실링(Sealant) 자동화 — 레이저 스캔 → cuRobo 경로 생성 → 실기 도포</h3><span class="badge">Sim-to-Real</span></div>
-        <div class="proj-date">📅 2026.09 ~ 진행 중</div>
+        <div class="proj-date">📅 2026.09 착수 · 제이엔이웍스</div>
         <div class="tags"><span class="tag">Isaac Sim</span><span class="tag">cuRobo</span><span class="tag">RB16-900E</span><span class="tag">Line Scanner</span><span class="tag">Pneumatic Control</span><span class="tag">Python</span></div>
         <p class="lead">시편의 3D 형상 취득부터 충돌 회피 경로 생성, 실제 로봇 도포까지 연결되는 협동로봇 실링 자동화 프로세스를 구축했습니다.</p>
         <ul>
-          <li><b>전체 공정</b>: 시편을 라인 스캐너로 스캔 → 데이터를 Isaac Sim에 업로드 → 실링 경로 생성 → cuRobo 알고리즘으로 충돌 회피 경로 생성 → 실제 로봇 구동으로 이어지는 프로세스를 구현했습니다.</li>
+          <li>라인 스캐너로 시편을 스캔해 Isaac Sim에 불러오고, 생성한 궤적을 실제 협동로봇에 전달했습니다.</li>
           <li><b>경로 생성·검증</b>: 라인 스캔 포인트클라우드로 시편 형상을 Isaac Sim에 재현하고, 작업 구간에 맞춘 실링 경로와 충돌 없는 로봇 궤적을 생성·검증했습니다.</li>
           <li><b>통합 제어·실기 테스트</b>: 공압 장치와 실링 토출기부터 라인 스캐너, Isaac Sim, cuRobo, 실제 로봇까지 직접 설정·연동하고 하나의 프로세스에서 제어해 실제 도포 동작을 확인했습니다.</li>
         </ul>
@@ -310,15 +310,14 @@
 
 
       <div class="proj">
-        <div class="proj-head"><span class="proj-num">03</span><h3>로봇 카메라 캘리브레이션 &amp; 4축 로봇 강화학습</h3><span class="badge">진행 중</span></div>
-        <div class="proj-date">📅 2026.06 ~ 진행 중</div>
+        <div class="proj-head"><span class="proj-num">03</span><h3>로봇 카메라 캘리브레이션 &amp; 4축 로봇 강화학습</h3></div>
+        <div class="proj-date">📅 2026.06 착수</div>
         <div class="tags"><span class="tag">Isaac Lab</span><span class="tag">Isaac Sim</span><span class="tag">RL</span><span class="tag">Camera Calibration</span><span class="tag">Mixed Palletizing</span><span class="tag">Python</span></div>
-        <p class="lead">카메라 캘리브레이션으로 비전-로봇 좌표를 정합하고, Mixed Palletizing(혼적 적재)용 4축 산업용 로봇을 Isaac Lab에서 강화학습(RL) 기반 동작으로 학습·검증하는 파이프라인을 구축 중.</p>
+        <p class="lead">혼적 적재 작업을 위해 카메라와 로봇의 좌표를 정합하고, Isaac Lab에서 4축 산업용 로봇의 동작을 학습·시험했습니다.</p>
         <ul>
-          <li><b>카메라 캘리브레이션</b>: 비전 좌표 ↔ 로봇 좌표 정합을 수행.</li>
-          <li><b>비전 기반 파지(grasp)</b>: RGB-D 카메라 인식으로 물체를 인식·파지하는 동작을 시뮬레이션에서 검증.</li>
-          <li><b>RL 환경/학습</b>: 4축 로봇을 대상으로 Isaac Lab 시뮬레이션 환경에서 강화학습(RL) 기반 동작을 학습·테스트.</li>
-          <li><b>의의</b>: 시뮬레이션 기반 로봇 학습과 AI 모델을 로봇 제어에 적용하는 역량으로 확장.</li>
+          <li><b>카메라 캘리브레이션</b>을 통해 비전 좌표계와 로봇 좌표계를 정합했습니다.</li>
+          <li>RGB-D 카메라로 물체를 인식하고 로봇이 해당 물체를 파지하는 동작을 시뮬레이션에서 검증했습니다.</li>
+          <li><b>강화학습</b> 환경을 구성해 4축 로봇의 적재 동작을 학습시키고 시뮬레이션에서 시험했습니다.</li>
         </ul>
       </div>
 
@@ -326,13 +325,13 @@
         <div class="proj-head"><span class="proj-num">04</span><h3>Isaac Sim 지게차(Forklift) AMR 주행 테스트 환경 구축</h3></div>
         <div class="proj-date">📅 2026.01 ~ 2026.06</div>
         <div class="tags"><span class="tag">Isaac Sim</span><span class="tag">USD</span><span class="tag">URDF</span><span class="tag">ROS2</span><span class="tag">Nav2</span></div>
-        <p class="lead">실물 지게차 제작·도입 전에 업체의 실제 창고를 Isaac Sim에 재현해 자율주행·정밀 도킹까지 완성하고, 검증된 ROS2 스택을 실물 지게차로 그대로 이관하는 것을 목표로 한 프로젝트. USD·URDF 제작부터 주행·도킹까지 거의 단독으로 파이프라인을 구축.</p>
+        <p class="lead">실물 지게차를 도입하기 전에 실제 창고를 Isaac Sim에 재현하고, 자율주행과 정밀 도킹을 가상 환경에서 검증했습니다. 여기서 검증한 ROS 2 소프트웨어를 실물에 이관하는 것을 목표로 삼았습니다.</p>
         <ul>
-          <li><b>USD·URDF 제작 (단독)</b>: SolidWorks 설계 → URDF → USD 변환으로 지게차 모델을 제작하고, 업체 <b>실제 공장 규모를 Isaac Sim 창고 씬으로 1:1 구현</b>. USD 에셋은 OpenUSD(pxr)·Git LFS로 버전관리.</li>
-          <li><b>SLAM·측위</b>: ZED 카메라 기반 RTAB-Map SLAM으로 창고 mapping을 생성하고, EKF(robot_localization)로 휠 odometry와 센서를 융합해 위치 추정 안정성을 확보.</li>
-          <li><b>자율주행</b>: Nav2에서 전역 경로는 Smac Planner, 지역 경로는 TEB(Timed Elastic Band) local planner로 구성. 후륜 조향 지게차 특성에 맞춘 Ackermann 제약 behavior tree를 적용·튜닝.</li>
-          <li><b>정밀 도킹</b>: opennav_docking 기반 커스텀 도킹 플러그인을 직접 구현해 AprilTag로 도킹 스테이션을 인식→접근→정렬하는 정밀 도킹까지 완료.</li>
-          <li><b>관제 연동</b>: amr_bridge(WebSocket)로 관제 UI ↔ 관제 Backend ↔ AMR Backend(ROS2) ↔ Isaac Sim/실물 지게차의 4-Tier 관제 아키텍처를 구성.</li>
+          <li>SolidWorks 설계를 URDF와 USD로 변환해 지게차 모델을 직접 제작하고, <b>창고를 실제 크기로 재현했습니다.</b> USD 에셋은 OpenUSD(pxr)와 Git LFS로 관리했습니다.</li>
+          <li>ZED 카메라와 RTAB-Map SLAM으로 창고 지도를 만들고, EKF(robot_localization)로 바퀴 오도메트리와 센서 데이터를 결합해 위치를 추정했습니다.</li>
+          <li><b>자율주행</b>에는 Nav2의 Smac Planner와 TEB 지역 경로 계획기를 사용했습니다. 후륜 조향 지게차에 맞게 애커먼 조향 제약을 적용하고 행동 트리를 조정했습니다.</li>
+          <li>opennav_docking 기반 플러그인을 개발해 지게차가 AprilTag로 도킹 위치를 인식하고 접근·정렬하도록 구현했습니다.</li>
+          <li>amr_bridge(WebSocket)로 관제 화면, 관제 서버, AMR의 ROS 2 서버, 시뮬레이터 또는 실물 지게차로 이어지는 <b>4단계 관제 구조</b>를 구성했습니다.</li>
         </ul>
         <div class="proj-videos">
           <div class="vid-item">
@@ -358,12 +357,11 @@
         <div class="proj-head"><span class="proj-num">05</span><h3>Dobot Nova2 매니퓰레이터 — 디지털 트윈 &amp; Sim-to-Real</h3><span class="badge">Sim-to-Real</span></div>
         <div class="proj-date">📅 2026.01 ~ 2026.04</div>
         <div class="tags"><span class="tag">Isaac Sim</span><span class="tag">Dobot Nova2</span><span class="tag">USD</span><span class="tag">URDF</span><span class="tag">ROS2</span><span class="tag">MoveIt</span><span class="tag">Sim-to-Real</span></div>
-        <p class="lead">6축 매니퓰레이터 Dobot Nova2를 Isaac Sim 디지털 트윈으로 구축하고, 커스텀 ROS2 브리지로 가상·실물을 동시에 구동하는 Sim-to-Real 구조를 단독으로 구현한 프로젝트.</p>
+        <p class="lead">6축 매니퓰레이터 Dobot Nova2의 디지털 트윈을 구축하고, ROS 2 브리지를 직접 개발해 가상 로봇과 실물 로봇을 동시에 구동했습니다.</p>
         <ul>
-          <li><b>USD·URDF 직접 제작</b>: Nova2 로봇을 URDF로, 작업대·박스 등 환경을 USD로 직접 제작해 Isaac Sim 씬을 구성하고, 관절·그리퍼를 ROS2 토픽으로 제어할 수 있도록 연결.</li>
-          <li><b>디지털 트윈 동작 연동</b>: 구성한 Isaac Sim 씬을 실물 Nova2와 ROS2로 연동해, 시뮬레이션 명령대로 가상·실물이 동일하게 움직이는 단계까지 구현·검증. (이후 적재 순서·placeability 등 팔레타이징 판정 로직은 별도 담당자가 진행)</li>
-          <li><b>Sim-to-Real 브리지 개발(단독)</b>: ROS2 → Isaac Sim → 실물 Nova2 명령 흐름을 설계하고 커스텀 브리지 패키지(nova2_real_bridge)를 직접 개발. MoveIt 명령을 가상(Isaac Sim)과 실물에 동시에 전달하고 JointState로 양방향 동기화하는 launch를 구성.</li>
-          <li><b>의의</b>: 매니퓰레이터 동작을 디지털 트윈에서 사전 검증하고 동일 명령으로 가상·실물을 동시 구동하는 Sim-to-Real 워크플로우를 USD·URDF 제작부터 브리지까지 단독으로 구현.</li>
+          <li>Nova2를 URDF로, 작업대와 박스를 USD로 제작해 Isaac Sim에 배치하고 관절과 그리퍼를 ROS 2 토픽으로 제어했습니다.</li>
+          <li><b>MoveIt</b> 명령을 가상 로봇과 실물 Nova2에 전달하는 브리지(nova2_real_bridge)를 개발했습니다. ROS 2 실행 파일을 구성해 관절 상태를 JointState로 양방향 동기화했습니다.</li>
+          <li>같은 명령을 받은 두 로봇이 동일하게 움직이는지 검증했습니다. 이후 적재 순서와 적재 가능 여부를 판단하는 로직은 다른 담당자가 개발했습니다.</li>
         </ul>
         <div class="proj-videos">
           <div class="vid-item">
@@ -385,12 +383,12 @@
         <div class="proj-head"><span class="proj-num">06</span><h3>Mecanum Wheel AMR — Isaac Sim 시뮬레이션 + 실물 자율주행</h3><span class="badge">Sim-to-Real</span></div>
         <div class="proj-date">📅 2025.10 ~ 2026.01</div>
         <div class="tags"><span class="tag">Isaac Sim</span><span class="tag">USD</span><span class="tag">URDF</span><span class="tag">ROS2</span><span class="tag">Nav2</span><span class="tag">SLAM</span><span class="tag">SAM</span><span class="tag">ZED</span><span class="tag">Odometry</span></div>
-        <p class="lead">메카넘 휠 AMR을 Isaac Sim에서 구현해 실물 주행 전 문제 요소를 사전 점검하고, 시뮬레이션에서 완성한 코드를 실물로 이관해 자율주행까지 완료한 프로젝트.</p>
+        <p class="lead">메카넘 휠 AMR의 센서와 구동계를 Isaac Sim에서 시험하고, 자율주행 코드를 실물 로봇에 이식해 주행을 검증했습니다.</p>
         <ul>
-          <li><b>시뮬레이션 환경 구축</b>: 설계 → URDF → USD 변환으로 메카넘 휠이 물리적으로 구르는 Isaac Sim 환경을 구현하고, ROS2로 카메라·LiDAR를 연동해 자율주행 시뮬레이션을 구성. 실물 주행 전 카메라·동작 구동·주행 시나리오를 사전 점검.</li>
-          <li><b>스테레오 depth 파이프라인</b>: Isaac Sim 스테레오 카메라를 입력받는 ROS2 패키지를 구현 — 좌·우 영상 → S2M2(스테레오 매칭 depth 추정) → disparity/depth → PointCloud2 변환·시각화까지의 흐름을 구성.</li>
-          <li><b>인식 연구</b>: 위 depth·포인트클라우드와 SAM 계열(세그멘테이션)을 결합해 장애물 탐지를 최종 목표로 연구. 실물은 ZED(zed-ros2-wrapper) 스테레오 입력을 사용.</li>
-          <li><b>실물 자율주행(Sim-to-Real)</b>: 실물 메카넘 AMR에서 ROS2 연동, 사람 탐지 알고리즘 파라미터 튜닝, Isaac Sim에서 작성한 코드를 실물로 이식해 자율주행을 직접 완료. 측위·주행은 카메라 기반 odometry·SLAM·Nav2로 구성.</li>
+          <li>설계 모델을 URDF와 USD로 변환해 메카넘 휠의 회전 동작을 구현했습니다. 카메라와 LiDAR를 ROS 2로 연결해 실물 주행 전에 센서와 주행 시나리오를 점검했습니다.</li>
+          <li>Isaac Sim의 좌우 카메라 영상을 S2M2로 처리하는 ROS 2 패키지를 개발했습니다. 시차와 깊이 추정 결과를 PointCloud2로 변환해 시각화했습니다.</li>
+          <li>깊이 정보와 포인트클라우드에 SAM 계열 분할 모델을 결합해 장애물을 탐지하는 방법을 연구했습니다. 실물에서는 ZED 스테레오 카메라와 zed-ros2-wrapper를 사용했습니다.</li>
+          <li>실물 AMR에 ROS 2를 연결해 사람 탐지 매개변수를 조정했습니다. 카메라 오도메트리와 SLAM으로 위치를 추정하고 Nav2로 자율주행을 구현했습니다.</li>
         </ul>
         <div class="proj-videos">
           <div class="vid-item">
@@ -428,28 +426,28 @@
       <h3>두산로보틱스 부트캠프 1기 (ROKEY)</h3>
       <div class="date">2024.06 ~ 2025.01 · 경남테크노파크 주관</div>
       <div class="sub">① 다중 로봇 시뮬레이션 &amp; URDF 모델링 (Gazebo · RViz2 · URDF · ROS2)</div>
-      <ul><li>URDF로 형상·TF 모델링, Gazebo에서 다중 TurtleBot 멀티로봇 시뮬레이션 구성 및 통합 launch 설계.</li></ul>
+      <ul><li>URDF로 로봇 형상과 좌표계를 모델링하고, Gazebo에서 여러 대의 TurtleBot을 함께 실행하는 시뮬레이션을 구성했습니다.</li></ul>
       <div class="sub">② 실내 자율주행 SLAM (ROS2 · SLAM · Nav2 · TurtleBot4)</div>
-      <ul><li>실내 지도 작성, 자동 탐색(explore) 및 목적지 자율주행 구현, PointCloud 기반 측위·주행 적용.</li></ul>
+      <ul><li>실내 지도를 작성하고 포인트클라우드 기반 측위를 적용해 자동 탐색과 목적지 자율주행을 구현했습니다.</li></ul>
       <div class="sub">③ AI 비전 객체 인식 &amp; 추적 (YOLOv8 · OpenCV)</div>
-      <ul><li>라벨링→학습→추론 전 과정 수행, 객체 추적(침입자 추적)·컨베이어 불량 검출 모델을 confusion matrix로 정량 평가·최적화.</li></ul>
+      <ul><li>데이터 라벨링부터 학습과 추론까지 진행했습니다. 혼동 행렬로 침입자 추적 모델과 컨베이어 불량 검출 모델을 평가하고 개선했습니다.</li></ul>
       <div class="sub">④ 협동로봇 제어 &amp; 서비스 로봇 (Doosan Robot2 · 매니퓰레이터)</div>
-      <ul><li>두산 협동로봇 2대 협업 제어, ArUco+캘리브레이션 기반 풀필먼트(피킹), 주문 DB 연동 식당 서비스 로봇 구현.</li></ul>
+      <ul><li>두산 협동로봇 두 대의 협업을 제어하고, ArUco 마커와 캘리브레이션을 활용해 피킹 작업을 구현했습니다. 식당 서비스 로봇은 주문 데이터베이스와 연동했습니다.</li></ul>
     </div>
 
     <div class="mini-card">
       <h3>스마트 물류 운영관리</h3>
       <div class="date">2024.06 ~ 2024.11</div>
-      <ul><li>데이터 분석 환경 구축, 통계·시계열 분석, 최적해 탐색 기법 학습.</li></ul>
+      <ul><li>데이터 분석 환경을 구축하고 통계·시계열 분석과 최적해 탐색 기법을 익혔습니다.</li></ul>
     </div>
 
     <div class="mini-card">
       <h3>학부 연구생 — 전기도금공정 불량품 검정</h3>
       <div class="date">2023.06 ~ 2023.12 · 협력업체 (주)KNIC</div>
       <ul>
-        <li>양품/불량품 차이를 보이는 공정 변수 식별 위한 EDA, 결측치·이상치 탐지 수행.</li>
-        <li>공정 변수 간 상관 분석 및 주성분 분석(PCA)으로 핵심 변수 도출.</li>
-        <li>불량 판별 머신러닝 모델 설계.</li>
+        <li>양품과 불량품을 구분하는 공정 변수를 찾기 위해 데이터를 탐색하고 결측치와 이상치를 확인했습니다.</li>
+        <li>공정 변수 간 상관관계와 주성분 분석(PCA) 결과를 바탕으로 핵심 변수를 추렸습니다.</li>
+        <li>선별한 변수를 바탕으로 불량 판별용 머신러닝 모델을 설계했습니다.</li>
       </ul>
     </div>
   </div>
